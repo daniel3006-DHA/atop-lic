@@ -1,8 +1,9 @@
 {
-  "issued": "2026-12-17T10:54:36Z",
+  "issued": "2026-12-17T20:55:56Z",
   "contact": "daniel.hansen@atop-europe.com",
-  "latest": "1.0.37", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_37.exe", "sha256": "89e7b2cbd9f181cb4521594d02c9d59f5c15ca254d94bb7409952594d3688ea1",
+  "latest": "1.0.41", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_41.exe", "sha256": "ad55f94f8aa89b88bb4d7dba6b5feddfdaf567314bc44d9e1076db0853b67c5e",
   "entries": [
-    {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup"}
+    {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup"},
+    {"salt": "736bafdfce21102a579e6fa101142ba0", "until": "2026-12-18T02:34:05Z", "revoked": false, "name": "Daniel"}
   ]
 }

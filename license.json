@@ -1,7 +1,7 @@
 {
-  "issued": "2026-12-17T09:54:49Z",
+  "issued": "2026-12-17T09:57:17Z",
   "latest": "1.0.36", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_36.exe", "sha256": "9b039c08c49f293d11ac3da9dfa7704aec080dbf6c8abe32b28ed4bc7395f29d",
   "entries": [
-    {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup", "features": "assembly;cisco;dac_pair;save_bin;dwdm;load;compare;save_image;chain;scan;diagnostics;manual_read;decoder_folder;settings", "feat_super": "assembly;cisco;dac_pair;save_bin;dwdm;load;compare;save_image;chain;scan;diagnostics;manual_read;decoder_folder;settings"}
+    {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup", "features": "assembly;cisco;dac_pair;save_bin;dwdm;load;compare;save_image;chain;scan;diagnostics;manual_read;decoder_folder;settings"}
   ]
 }

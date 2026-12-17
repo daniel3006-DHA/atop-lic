@@ -1,7 +1,7 @@
 {
-  "issued": "2026-12-17T06:43:35Z",
+  "issued": "2026-12-17T06:45:56Z",
   "entries": [
-    {"salt": "2bb943f37b7ba591ac831a0991e9d10a", "until": "2027-01-16T06:36:00Z", "revoked": false, "name": "Kasper"},
-    {"salt": "4126acbbb87961e7ddd114031833566d", "until": "2027-01-16T06:40:57Z", "revoked": false, "name": "Kasper(2Cup)"}
+    {"salt": "2bb943f37b7ba591ac831a0991e9d10a", "until": "2027-01-16T06:45:45Z", "revoked": false, "name": "Kasper"},
+    {"salt": "4126acbbb87961e7ddd114031833566d", "until": "2027-01-16T06:45:52Z", "revoked": false, "name": "Kasper(2Cup)"}
   ]
 }

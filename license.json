@@ -1,7 +1,6 @@
 {
-  "issued": "2026-12-17T06:48:25Z",
+  "issued": "2026-12-17T07:39:43Z",
   "entries": [
-    {"salt": "2bb943f37b7ba591ac831a0991e9d10a", "until": "2027-01-16T06:45:45Z", "revoked": false, "name": "Kasper"},
-    {"salt": "4126acbbb87961e7ddd114031833566d", "until": "2027-01-16T06:45:52Z", "revoked": false, "name": "Kasper(2Cup)"}
+    {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup"}
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "issued": "2026-12-18T20:36:40Z",
+  "issued": "2026-12-19T00:42:28Z",
   "contact": "daniel.hansen@atop-europe.com",
   "repurl": "https://atop-stats.daniel300689.workers.dev", "repkey": "WGoo3wYnfyOlitpTm9ZDWdenvo8d",
-  "latest": "1.0.50", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_50.exe", "sha256": "e4eee11a7102373a5fdaec69245e40b1b5bc8fcfce729683fd794bf6f420b49f",
+  "latest": "1.0.55", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_55.exe", "sha256": "c571668389fed7d6f98c423ff3dcc128273997c03fb051c25ee45c725992b57f",
   "entries": [
     {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup", "theme": "jul"},
     {"salt": "c27b12bb9d11836afeab41f384ed5805", "until": "2026-12-23T14:49:39Z", "revoked": false, "name": "Daniel"},

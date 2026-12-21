@@ -1,11 +1,10 @@
 {
-  "issued": "2026-12-19T00:42:39Z",
+  "issued": "2026-12-21T08:48:49Z",
   "contact": "daniel.hansen@atop-europe.com",
   "repurl": "https://atop-stats.daniel300689.workers.dev", "repkey": "WGoo3wYnfyOlitpTm9ZDWdenvo8d",
-  "latest": "1.0.55", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_55.exe", "sha256": "c571668389fed7d6f98c423ff3dcc128273997c03fb051c25ee45c725992b57f",
+  "latest": "1.0.59", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_59.exe", "sha256": "23aaa843ce55347d7ce47e61df8f3184a7b7aca5e1cc1fbacf053402cbd1d641",
   "entries": [
-    {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup", "theme": "jul"},
-    {"salt": "c27b12bb9d11836afeab41f384ed5805", "until": "2026-12-23T14:49:39Z", "revoked": false, "name": "Daniel"},
-    {"salt": "b3cd955f45d88407864658bfd73b4e89", "until": "2027-01-17T20:35:32Z", "revoked": false, "name": "Daniel Tidselbak"}
+    {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup", "theme": "jul", "company": "ATOP"},
+    {"salt": "b3cd955f45d88407864658bfd73b4e89", "until": "2027-01-17T20:35:32Z", "revoked": false, "name": "Daniel Tidselbak", "company": "ATOP"}
   ]
 }

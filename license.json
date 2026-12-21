@@ -1,8 +1,8 @@
 {
-  "issued": "2026-12-21T08:50:08Z",
+  "issued": "2026-12-21T12:36:27Z",
   "contact": "daniel.hansen@atop-europe.com",
   "repurl": "https://atop-stats.daniel300689.workers.dev", "repkey": "WGoo3wYnfyOlitpTm9ZDWdenvo8d",
-  "latest": "1.0.59", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_59.exe", "sha256": "23aaa843ce55347d7ce47e61df8f3184a7b7aca5e1cc1fbacf053402cbd1d641",
+  "latest": "1.0.61", "url": "https://raw.githubusercontent.com/daniel3006-DHA/atop-lic/main/ATOP_update_1_0_61.exe", "sha256": "7a24b8e990b1b4a3ad1a3b8406a488e3aa9cd440b5a883a643ae03aecce42ad1",
   "entries": [
     {"salt": "15c8072cbb59a64569e3ef717318620b", "until": "2027-01-16T07:38:10Z", "revoked": false, "name": "Kasper 2Cup", "theme": "jul", "company": "ATOP"},
     {"salt": "b3cd955f45d88407864658bfd73b4e89", "until": "2027-01-17T20:35:32Z", "revoked": false, "name": "Daniel Tidselbak", "company": "ATOP"}
